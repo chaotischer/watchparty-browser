@@ -1,4 +1,4 @@
-# # WatchParty Browser
+# WatchParty Browser
 
 Windows x64 browser build with H.264/AAC for the WatchParty Minecraft mod. Twitch needs these codecs, and the browser that the mod normally uses does not include them.
 
